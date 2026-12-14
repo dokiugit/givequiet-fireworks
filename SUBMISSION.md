@@ -9,5 +9,5 @@
   identity redaction -> anonymous matching with reasons -> one-time handover
   code (hash-only storage) -> confirmation. Deterministic rules decide;
   model advice is structured and validated.
-- Repo: TBD public GitHub. Video: TBD 2-4 min (problem -> live demo with real
+- Repo: https://github.com/dokiugit/givequiet-fireworks (public). Video: TBD 2-4 min (problem -> live demo with real
   input -> how Nexus was used -> limits). Nexus proof: TBD redacted dashboard.
