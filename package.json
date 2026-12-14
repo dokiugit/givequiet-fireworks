@@ -1,0 +1,16 @@
+{
+  "dependencies": {},
+  "description": "GiveQuiet anonymous giving agent \u2014 built 15 Dec 2026 during Fireworks Ultra-fast Buildathon (Indie solo, Nexus Auto open weights).",
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18"
+  },
+  "name": "fireworks-givequiet",
+  "private": true,
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/givequiet.test.js"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}
